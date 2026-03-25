@@ -1,0 +1,3066 @@
+[
+  {
+    "domain": "jcmobilecigars.com",
+    "technologies": {
+      "CMS": {
+        "name": "Squarespace",
+        "proof": "Found squarespace.com in HTML"
+      },
+      "Server": {
+        "name": "Squarespace",
+        "proof": "HTTP Header Server: Squarespace"
+      }
+    }
+  },
+  {
+    "domain": "somalidisablesupport.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ],
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "yourfamilylines.com",
+    "error": "HTTPSConnectionPool(host='yourfamilylines.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1032)')))",
+    "technologies": {}
+  },
+  {
+    "domain": "szentkristofudvarhaz.hu",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        },
+        {
+          "name": "Segment",
+          "proof": "Found Segment script in HTML"
+        }
+      ],
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "disneystore.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "chavchavadze-m2-41-tbilisi.booked.net",
+    "technologies": {
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "trs-energycontrol.de",
+    "technologies": {
+      "CMS": {
+        "name": "Wix",
+        "proof": "Found wixstatic.com in HTML"
+      }
+    }
+  },
+  {
+    "domain": "xn--kleoghvidevareservice-qfc.dk",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "nginx/1.29.1",
+        "proof": "HTTP Header Server: nginx/1.29.1"
+      }
+    }
+  },
+  {
+    "domain": "gogroupauto.com",
+    "error": "HTTPSConnectionPool(host='gogroupauto.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='gogroupauto.com', port=443): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "technologies": {}
+  },
+  {
+    "domain": "231selfstorage.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "Backend": {
+        "name": "WP Engine",
+        "proof": "HTTP Header X-Powered-By: WP Engine"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "globalrn.com",
+    "technologies": {
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "cytofastmed.com",
+    "error": "HTTPSConnectionPool(host='cytofastmed.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='cytofastmed.com', port=443): Failed to resolve 'cytofastmed.com' ([Errno 11002] getaddrinfo failed)\"))",
+    "technologies": {}
+  },
+  {
+    "domain": "5starremoval.weebly.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "coenzwezerijnen.nu",
+    "error": "HTTPSConnectionPool(host='coenzwezerijnen.nu', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1032)')))",
+    "technologies": {}
+  },
+  {
+    "domain": "gutendorf.ru",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "nginx/1.28.2",
+        "proof": "HTTP Header Server: nginx/1.28.2"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ],
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "katesworldtravel.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Facebook Pixel",
+          "proof": "Found Facebook tracking pixel"
+        }
+      ],
+      "Server": {
+        "name": "nginx/1.27.2",
+        "proof": "HTTP Header Server: nginx/1.27.2"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "3xd.co.uk",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "Backend": {
+        "name": "WP Engine",
+        "proof": "HTTP Header X-Powered-By: WP Engine"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "gapconstructionwi.com",
+    "technologies": {
+      "CMS": {
+        "name": "Wix",
+        "proof": "Found wixstatic.com in HTML"
+      }
+    }
+  },
+  {
+    "domain": "imgs.co.jp",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "clotting-guide.online",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "38inspect.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "newbeaverborough.org",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      }
+    }
+  },
+  {
+    "domain": "largsbaychiropractic.com.au",
+    "technologies": {
+      "CMS": {
+        "name": "Squarespace",
+        "proof": "Found squarespace.com in HTML"
+      },
+      "Server": {
+        "name": "Squarespace",
+        "proof": "HTTP Header Server: Squarespace"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "rsthealthcare.com",
+    "technologies": {
+      "Server": {
+        "name": "LiteSpeed",
+        "proof": "HTTP Header Server: LiteSpeed"
+      },
+      "Backend": {
+        "name": "PHP/7.4.33",
+        "proof": "HTTP Header X-Powered-By: PHP/7.4.33"
+      }
+    }
+  },
+  {
+    "domain": "dioxoxigenio.com.br",
+    "error": "HTTPSConnectionPool(host='dioxoxigenio.com.br', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'dioxoxigenio.com.br'. (_ssl.c:1032)\")))",
+    "technologies": {}
+  },
+  {
+    "domain": "doringpoort.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "fsbwyoming.com",
+    "technologies": {}
+  },
+  {
+    "domain": "msc-manching.de",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "sgsextremaratio.it",
+    "technologies": {
+      "JS Frameworks": [
+        {
+          "name": "Nuxt.js",
+          "proof": "Found __NUXT__ in HTML"
+        },
+        {
+          "name": "Vue.js",
+          "proof": "Found Vue.js attributes in HTML"
+        }
+      ],
+      "Server": {
+        "name": "nginx/1.18.0 (Ubuntu)",
+        "proof": "HTTP Header Server: nginx/1.18.0 (Ubuntu)"
+      },
+      "Live Chat": [
+        {
+          "name": "Intercom",
+          "proof": "Found Intercom in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "coastwidemechanicalcentralcoast.com.au",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "LiteSpeed",
+        "proof": "HTTP Header Server: LiteSpeed"
+      },
+      "Backend": {
+        "name": "PHP/7.4.33",
+        "proof": "HTTP Header X-Powered-By: PHP/7.4.33"
+      }
+    }
+  },
+  {
+    "domain": "amourfinder.com",
+    "technologies": {}
+  },
+  {
+    "domain": "lojatatical.com.br",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "gocache",
+        "proof": "HTTP Header Server: gocache"
+      }
+    }
+  },
+  {
+    "domain": "jobresourcecentre.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "Flywheel/5.1.0",
+        "proof": "HTTP Header Server: Flywheel/5.1.0"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Email Marketing": [
+        {
+          "name": "Mailchimp",
+          "proof": "Found Mailchimp in HTML"
+        }
+      ],
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "ferienwohnung-kastell.de",
+    "error": "HTTPSConnectionPool(host='ferienwohnung-kastell.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ferienwohnung-kastell.de', port=443): Failed to resolve 'ferienwohnung-kastell.de' ([Errno 11001] getaddrinfo failed)\"))",
+    "technologies": {}
+  },
+  {
+    "domain": "253media.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "velvety.eu",
+    "technologies": {
+      "Server": {
+        "name": "CERN httpd",
+        "proof": "HTTP Header Server: CERN httpd"
+      }
+    }
+  },
+  {
+    "domain": "doortodoororganics.com",
+    "technologies": {
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Live Chat": [
+        {
+          "name": "Tawk.to",
+          "proof": "Found Tawk.to in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "kentpropertyrenovations.co.uk",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "fisherinvestments.com",
+    "technologies": {
+      "Server": {
+        "name": "AkamaiGHost",
+        "proof": "HTTP Header Server: AkamaiGHost"
+      }
+    }
+  },
+  {
+    "domain": "rionecontrastanga.net",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Backend": {
+        "name": "PHP/7.4.33",
+        "proof": "HTTP Header X-Powered-By: PHP/7.4.33"
+      }
+    }
+  },
+  {
+    "domain": "stwannas.com",
+    "technologies": {
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "empresasori.com",
+    "error": "HTTPSConnectionPool(host='empresasori.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1032)')))",
+    "technologies": {}
+  },
+  {
+    "domain": "familybroker.cz",
+    "error": "HTTPSConnectionPool(host='familybroker.cz', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1032)')))",
+    "technologies": {}
+  },
+  {
+    "domain": "genesisny.net",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        },
+        {
+          "name": "Segment",
+          "proof": "Found Segment script in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "5w.design",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "Backend": {
+        "name": "WP Engine",
+        "proof": "HTTP Header X-Powered-By: WP Engine"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "huberautomotive.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Facebook Pixel",
+          "proof": "Found Facebook tracking pixel"
+        }
+      ],
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "marien-apotheke-grefrath-app.de",
+    "technologies": {}
+  },
+  {
+    "domain": "centreconsiliereavort.ro",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "LiteSpeed",
+        "proof": "HTTP Header Server: LiteSpeed"
+      },
+      "Backend": {
+        "name": "PHP/7.4.33",
+        "proof": "HTTP Header X-Powered-By: PHP/7.4.33"
+      }
+    }
+  },
+  {
+    "domain": "infoaboutnetwork.com",
+    "technologies": {
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "11853prospecthill.com",
+    "technologies": {
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "passwordstore.it",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ],
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "avocatalinamanciu.ro",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "abcdpinturas.com.br",
+    "error": "HTTPSConnectionPool(host='abcdpinturas.com.br', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='abcdpinturas.com.br', port=443): Failed to resolve 'abcdpinturas.com.br' ([Errno 11001] getaddrinfo failed)\"))",
+    "technologies": {}
+  },
+  {
+    "domain": "dssfla.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "nginx/1.25.5",
+        "proof": "HTTP Header Server: nginx/1.25.5"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ],
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "weducars.co.za",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "LiteSpeed",
+        "proof": "HTTP Header Server: LiteSpeed"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "4stonebuildings.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "maniaupiekszania.pl",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "Apache/2",
+        "proof": "HTTP Header Server: Apache/2"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ],
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "sprucemeadowsmd.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      },
+      "Backend": {
+        "name": "PHP/8.3.30",
+        "proof": "HTTP Header X-Powered-By: PHP/8.3.30"
+      }
+    }
+  },
+  {
+    "domain": "natedea.co.uk",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      },
+      "Backend": {
+        "name": "WP Engine",
+        "proof": "HTTP Header X-Powered-By: WP Engine"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ],
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "loizillon.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "haus-muehlenfeld-pommerby.de",
+    "technologies": {
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      }
+    }
+  },
+  {
+    "domain": "arenaskolor.se",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      },
+      "Backend": {
+        "name": "Seravo",
+        "proof": "HTTP Header X-Powered-By: Seravo"
+      }
+    }
+  },
+  {
+    "domain": "boken.ch",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      }
+    }
+  },
+  {
+    "domain": "restwellstreetmedicalcentre.com.au",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "LiteSpeed",
+        "proof": "HTTP Header Server: LiteSpeed"
+      }
+    }
+  },
+  {
+    "domain": "den-a-sha.co.jp",
+    "technologies": {
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "365outsource.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ],
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "aida-cruises.at",
+    "technologies": {
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "lets.gr",
+    "technologies": {
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      }
+    }
+  },
+  {
+    "domain": "skywayrestaurants.net",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "nginx/1.27.2",
+        "proof": "HTTP Header Server: nginx/1.27.2"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "2020wealthadvisory.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "hnafirm.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "nginx/1.18.0 (Ubuntu)",
+        "proof": "HTTP Header Server: nginx/1.18.0 (Ubuntu)"
+      },
+      "Live Chat": [
+        {
+          "name": "Intercom",
+          "proof": "Found Intercom in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "itsolutions24.pl",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "aaice.net",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "ecolab.com",
+    "technologies": {
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "mehmetefendimacedonia.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "laplumedelisibilite.fr",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      },
+      "Backend": {
+        "name": "PHP/8.2.30, PleskLin",
+        "proof": "HTTP Header X-Powered-By: PHP/8.2.30, PleskLin"
+      }
+    }
+  },
+  {
+    "domain": "2ldm.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "JS Frameworks": [
+        {
+          "name": "Vue.js",
+          "proof": "Found Vue.js attributes in HTML"
+        }
+      ],
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "Sucuri/Cloudproxy",
+        "proof": "HTTP Header Server: Sucuri/Cloudproxy"
+      },
+      "Security": [
+        {
+          "name": "Sucuri",
+          "proof": "Found Sucuri references"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "westchesterpointechiro.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "cei-expertises.fr",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "LiteSpeed",
+        "proof": "HTTP Header Server: LiteSpeed"
+      },
+      "Backend": {
+        "name": "PHP/8.2.29",
+        "proof": "HTTP Header X-Powered-By: PHP/8.2.29"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "seringa-safaris.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "1planettechnologies.weebly.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "soziale-dreigliederung.de",
+    "error": "HTTPSConnectionPool(host='soziale-dreigliederung.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)')))",
+    "technologies": {}
+  },
+  {
+    "domain": "premierhomeremodeling.net",
+    "technologies": {
+      "JS Frameworks": [
+        {
+          "name": "Next.js",
+          "proof": "Found __NEXT_DATA__ in HTML"
+        }
+      ],
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      }
+    }
+  },
+  {
+    "domain": "bas-ingenieria.cl",
+    "technologies": {
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "produkttheater.de",
+    "error": "HTTPSConnectionPool(host='produkttheater.de', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'produkttheater.de'. (_ssl.c:1032)\")))",
+    "technologies": {}
+  },
+  {
+    "domain": "unnames.com",
+    "technologies": {
+      "CMS": {
+        "name": "Shopify",
+        "proof": "Found Shopify CDN in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "handycars.com",
+    "error": "HTTPSConnectionPool(host='handycars.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='handycars.com', port=443) at 0x23312d77d90>, 'Connection to handycars.com timed out. (connect timeout=10)'))",
+    "technologies": {}
+  },
+  {
+    "domain": "antikebau.de",
+    "technologies": {
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "3strandschurch.org",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "Backend": {
+        "name": "WP Engine",
+        "proof": "HTTP Header X-Powered-By: WP Engine"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "alabamabuildingcontractor.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "resourceservicesolutions.com",
+    "technologies": {
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "skywardspeech.com.au",
+    "technologies": {
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "sevecoitalia.com",
+    "technologies": {
+      "Server": {
+        "name": "Microsoft-IIS/8.0",
+        "proof": "HTTP Header Server: Microsoft-IIS/8.0"
+      },
+      "Backend": {
+        "name": "ASP.NET",
+        "proof": "HTTP Header X-Powered-By: ASP.NET"
+      }
+    }
+  },
+  {
+    "domain": "nielsbirk.dk",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        },
+        {
+          "name": "Facebook Pixel",
+          "proof": "Found Facebook tracking pixel"
+        }
+      ],
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Email Marketing": [
+        {
+          "name": "Mailchimp",
+          "proof": "Found Mailchimp in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "branson-connection.com",
+    "technologies": {
+      "Server": {
+        "name": "openresty",
+        "proof": "HTTP Header Server: openresty"
+      }
+    }
+  },
+  {
+    "domain": "phucankhanggroup.com",
+    "technologies": {
+      "Server": {
+        "name": "Microsoft-IIS/10.0",
+        "proof": "HTTP Header Server: Microsoft-IIS/10.0"
+      }
+    }
+  },
+  {
+    "domain": "roccofortehotels.cn",
+    "technologies": {
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "everhartsoutdoor.com",
+    "error": "HTTPSConnectionPool(host='www.everhartsoutdoor.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.everhartsoutdoor.com'. (_ssl.c:1032)\")))",
+    "technologies": {}
+  },
+  {
+    "domain": "europeaninns.com",
+    "technologies": {
+      "Server": {
+        "name": "Apache/2",
+        "proof": "HTTP Header Server: Apache/2"
+      }
+    }
+  },
+  {
+    "domain": "massageforworldpeace.com",
+    "technologies": {
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "cultivateventures.co.nz",
+    "technologies": {
+      "CMS": {
+        "name": "Squarespace",
+        "proof": "Found squarespace.com in HTML"
+      },
+      "Server": {
+        "name": "Squarespace",
+        "proof": "HTTP Header Server: Squarespace"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "amaronbattery.in",
+    "error": "HTTPSConnectionPool(host='amaronbattery.in', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'amaronbattery.in'. (_ssl.c:1032)\")))",
+    "technologies": {}
+  },
+  {
+    "domain": "radxmobile.com",
+    "technologies": {
+      "CMS": {
+        "name": "Wix",
+        "proof": "Found wixstatic.com in HTML"
+      }
+    }
+  },
+  {
+    "domain": "2-com.net",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "3bsexcavating.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "Backend": {
+        "name": "WP Engine",
+        "proof": "HTTP Header X-Powered-By: WP Engine"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "weissbauchpapageien.de",
+    "technologies": {
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "959marine.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "hansis-knusperhendl-foodtruck.eatbu.com",
+    "technologies": {}
+  },
+  {
+    "domain": "broganlmt.com",
+    "technologies": {
+      "CMS": {
+        "name": "Wix",
+        "proof": "Found wixstatic.com in HTML"
+      }
+    }
+  },
+  {
+    "domain": "juanmunozhomesmart.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "buchhaltungsservice-koenig.de",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "Apache/2.4.66 (Unix)",
+        "proof": "HTTP Header Server: Apache/2.4.66 (Unix)"
+      },
+      "Backend": {
+        "name": "PHP/8.4.19",
+        "proof": "HTTP Header X-Powered-By: PHP/8.4.19"
+      }
+    }
+  },
+  {
+    "domain": "solvos.nl",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "Prometheus",
+        "proof": "HTTP Header Server: Prometheus"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "261welfarefund.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "Backend": {
+        "name": "WP Engine",
+        "proof": "HTTP Header X-Powered-By: WP Engine"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "costa-coffee.be",
+    "technologies": {
+      "Server": {
+        "name": "AkamaiNetStorage",
+        "proof": "HTTP Header Server: AkamaiNetStorage"
+      }
+    }
+  },
+  {
+    "domain": "startravelcompany.com",
+    "error": "HTTPSConnectionPool(host='startravelcompany.com', port=443): Read timed out. (read timeout=10)",
+    "technologies": {}
+  },
+  {
+    "domain": "disinfestazioniepiscine.it",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        },
+        {
+          "name": "Segment",
+          "proof": "Found Segment script in HTML"
+        },
+        {
+          "name": "Facebook Pixel",
+          "proof": "Found Facebook tracking pixel"
+        }
+      ],
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "lscms.org",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "3dwealthadvisory.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "jackwills.com",
+    "error": "HTTPSConnectionPool(host='jackwills.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jackwills.com', port=443) at 0x23312d76c10>, 'Connection to jackwills.com timed out. (connect timeout=10)'))",
+    "technologies": {}
+  },
+  {
+    "domain": "nevsproductions.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      }
+    }
+  },
+  {
+    "domain": "kande-hoikuen.ed.jp",
+    "technologies": {
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      }
+    }
+  },
+  {
+    "domain": "orifoodsco.com",
+    "technologies": {
+      "CMS": {
+        "name": "Squarespace",
+        "proof": "Found squarespace.com in HTML"
+      },
+      "Server": {
+        "name": "Squarespace",
+        "proof": "HTTP Header Server: Squarespace"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "deerfieldbeachautomall.com",
+    "technologies": {
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "insieme.stanford.edu",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "layer7innovations.ca",
+    "technologies": {
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "makpharma-eg.com",
+    "technologies": {
+      "Server": {
+        "name": "DPS/2.0.0+sha-a68dda9",
+        "proof": "HTTP Header Server: DPS/2.0.0+sha-a68dda9"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "ejc-courtage-assurances.fr",
+    "technologies": {
+      "Server": {
+        "name": "OVHcloud",
+        "proof": "HTTP Header Server: OVHcloud"
+      },
+      "Backend": {
+        "name": "PHP/8.1",
+        "proof": "HTTP Header X-Powered-By: PHP/8.1"
+      }
+    }
+  },
+  {
+    "domain": "ferrateoxidant.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "oakwell.vet",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        },
+        {
+          "name": "Facebook Pixel",
+          "proof": "Found Facebook tracking pixel"
+        }
+      ],
+      "Server": {
+        "name": "nginx-rc",
+        "proof": "HTTP Header Server: nginx-rc"
+      }
+    }
+  },
+  {
+    "domain": "mysterion.hr",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ],
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "howellmotors.com",
+    "error": "HTTPSConnectionPool(host='howellmotors.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='howellmotors.com', port=443) at 0x23312d76ad0>, 'Connection to howellmotors.com timed out. (connect timeout=10)'))",
+    "technologies": {}
+  },
+  {
+    "domain": "lorenz-baumarkt.de",
+    "technologies": {
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      },
+      "Payment": [
+        {
+          "name": "PayPal",
+          "proof": "Found PayPal SDK in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "eclairage-solaire-occitanie.com",
+    "technologies": {
+      "CMS": {
+        "name": "Wix",
+        "proof": "Found wixstatic.com in HTML"
+      }
+    }
+  },
+  {
+    "domain": "cmc01village.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "maiquotes.net",
+    "error": "HTTPSConnectionPool(host='maiquotes.net', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'maiquotes.net'. (_ssl.c:1032)\")))",
+    "technologies": {}
+  },
+  {
+    "domain": "cmresolutions.com",
+    "error": "HTTPSConnectionPool(host='cmresolutions.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cmresolutions.com'. (_ssl.c:1032)\")))",
+    "technologies": {}
+  },
+  {
+    "domain": "wglchurch.com",
+    "technologies": {}
+  },
+  {
+    "domain": "nwmotorinn.com",
+    "technologies": {
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "dorpsbelangen.nu",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      },
+      "Backend": {
+        "name": "PHP/8.4.19",
+        "proof": "HTTP Header X-Powered-By: PHP/8.4.19"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ],
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "littlerockafamily.de",
+    "error": "HTTPSConnectionPool(host='littlerockafamily.de', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='littlerockafamily.de', port=443): Failed to resolve 'littlerockafamily.de' ([Errno 11002] getaddrinfo failed)\"))",
+    "technologies": {}
+  },
+  {
+    "domain": "evelynanders.com",
+    "technologies": {
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "domekvefaru.com",
+    "error": "HTTPSConnectionPool(host='domekvefaru.com', port=443): Read timed out. (read timeout=10)",
+    "technologies": {}
+  },
+  {
+    "domain": "sdmdjentertainment.com",
+    "technologies": {
+      "Server": {
+        "name": "DPS/2.0.0+sha-a68dda9",
+        "proof": "HTTP Header Server: DPS/2.0.0+sha-a68dda9"
+      }
+    }
+  },
+  {
+    "domain": "ideenhunger.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        },
+        {
+          "name": "Hotjar",
+          "proof": "Found hotjar.com in HTML"
+        },
+        {
+          "name": "Facebook Pixel",
+          "proof": "Found Facebook tracking pixel"
+        }
+      ],
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "jenniferbacksteininteriors.com",
+    "technologies": {
+      "CMS": {
+        "name": "Squarespace",
+        "proof": "Found squarespace.com in HTML"
+      },
+      "Server": {
+        "name": "Squarespace",
+        "proof": "HTTP Header Server: Squarespace"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "elcolegiocongresosyrestaurante.com",
+    "technologies": {
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      }
+    }
+  },
+  {
+    "domain": "northshoremacnut.com",
+    "technologies": {
+      "CMS": {
+        "name": "Wix",
+        "proof": "Found wixstatic.com in HTML"
+      }
+    }
+  },
+  {
+    "domain": "powercleaning.services",
+    "technologies": {
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      }
+    }
+  },
+  {
+    "domain": "stoperbis.pl",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        },
+        {
+          "name": "Segment",
+          "proof": "Found Segment script in HTML"
+        }
+      ],
+      "Server": {
+        "name": "Apache/2",
+        "proof": "HTTP Header Server: Apache/2"
+      }
+    }
+  },
+  {
+    "domain": "verticalcommunitychurch.com",
+    "error": "HTTPSConnectionPool(host='verticalcommunitychurch.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='verticalcommunitychurch.com', port=443) at 0x23312d75e50>, 'Connection to verticalcommunitychurch.com timed out. (connect timeout=10)'))",
+    "technologies": {}
+  },
+  {
+    "domain": "gitesducharmois.fr",
+    "technologies": {
+      "CMS": {
+        "name": "Wix",
+        "proof": "Found wixstatic.com in HTML"
+      }
+    }
+  },
+  {
+    "domain": "allegrocreditbeta.com",
+    "technologies": {
+      "Server": {
+        "name": "CloudFront",
+        "proof": "HTTP Header Server: CloudFront"
+      }
+    }
+  },
+  {
+    "domain": "hoffmaninstitute.co.uk",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "a3sec.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        },
+        {
+          "name": "Hotjar",
+          "proof": "Found hotjar.com in HTML"
+        }
+      ],
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "concrete-fitness.edan.io",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "nicholsonchiro.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ],
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "la-residenza-del-principe-rome-it.booked.net",
+    "technologies": {
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "jonesbuickgmc.com",
+    "error": "HTTPSConnectionPool(host='jonesbuickgmc.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='jonesbuickgmc.com', port=443): Failed to resolve 'jonesbuickgmc.com' ([Errno 11001] getaddrinfo failed)\"))",
+    "technologies": {}
+  },
+  {
+    "domain": "xn--jobvrkstedet-9cb.nu",
+    "technologies": {
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      }
+    }
+  },
+  {
+    "domain": "appelpsychotherapy.com",
+    "technologies": {
+      "CMS": {
+        "name": "Wix",
+        "proof": "Found wixstatic.com in HTML"
+      }
+    }
+  },
+  {
+    "domain": "brucebournesold.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "pcb-cpb.com",
+    "technologies": {
+      "CMS": {
+        "name": "Wix",
+        "proof": "Found wixstatic.com in HTML"
+      }
+    }
+  },
+  {
+    "domain": "chiantifiorentino.it",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "Microsoft-IIS/10.0",
+        "proof": "HTTP Header Server: Microsoft-IIS/10.0"
+      },
+      "Backend": {
+        "name": "ASP.NET",
+        "proof": "HTTP Header X-Powered-By: ASP.NET"
+      }
+    }
+  },
+  {
+    "domain": "11thhourracing.org",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "miratrade.com.tr",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "freo.com.au",
+    "technologies": {
+      "Server": {
+        "name": "LiteSpeed",
+        "proof": "HTTP Header Server: LiteSpeed"
+      }
+    }
+  },
+  {
+    "domain": "fluxar.com.ar",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "LiteSpeed",
+        "proof": "HTTP Header Server: LiteSpeed"
+      },
+      "Backend": {
+        "name": "PHP/8.1.33",
+        "proof": "HTTP Header X-Powered-By: PHP/8.1.33"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ],
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "redpants.jp",
+    "technologies": {
+      "CMS": {
+        "name": "Squarespace",
+        "proof": "Found squarespace.com in HTML"
+      },
+      "Server": {
+        "name": "Squarespace",
+        "proof": "HTTP Header Server: Squarespace"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "bata.edu.hu",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "3-energie-klaas.de",
+    "technologies": {
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "labdemo.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      }
+    }
+  },
+  {
+    "domain": "1ststopsupply.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "celiabedilia.com",
+    "error": "HTTPSConnectionPool(host='celiabedilia.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='celiabedilia.com', port=443): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))",
+    "technologies": {}
+  },
+  {
+    "domain": "davidloeppke.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "openresty",
+        "proof": "HTTP Header Server: openresty"
+      }
+    }
+  },
+  {
+    "domain": "wrinkle-pei.cz",
+    "error": "HTTPSConnectionPool(host='wrinkle-pei.cz', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'wrinkle-pei.cz'. (_ssl.c:1032)\")))",
+    "technologies": {}
+  },
+  {
+    "domain": "koniczynka.info.pl",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Facebook Pixel",
+          "proof": "Found Facebook tracking pixel"
+        }
+      ],
+      "Server": {
+        "name": "Apache/2",
+        "proof": "HTTP Header Server: Apache/2"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "footasylum.com",
+    "technologies": {
+      "Server": {
+        "name": "Microsoft-IIS/10.0",
+        "proof": "HTTP Header Server: Microsoft-IIS/10.0"
+      }
+    }
+  },
+  {
+    "domain": "2agateway.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "ledestjernenstu.dk",
+    "technologies": {
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      }
+    }
+  },
+  {
+    "domain": "1stlocksheathscouts.org.uk",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "tamcconstruction.net",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "abbikadabbisbakingco.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "herbalwise.ie",
+    "technologies": {
+      "CMS": {
+        "name": "Shopify",
+        "proof": "Found Shopify CDN in HTML"
+      },
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Payment": [
+        {
+          "name": "PayPal",
+          "proof": "Found PayPal SDK in HTML"
+        }
+      ],
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "deepseass.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "OVHcloud",
+        "proof": "HTTP Header Server: OVHcloud"
+      },
+      "Backend": {
+        "name": "PHP/8.2",
+        "proof": "HTTP Header X-Powered-By: PHP/8.2"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "aardvarkelectriccorp.com",
+    "error": "HTTPSConnectionPool(host='aardvarkelectriccorp.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1032)')))",
+    "technologies": {}
+  },
+  {
+    "domain": "needaphysio.com",
+    "technologies": {
+      "CMS": {
+        "name": "Wix",
+        "proof": "Found wixstatic.com in HTML"
+      }
+    }
+  },
+  {
+    "domain": "thomasrosenbaum.com",
+    "technologies": {
+      "CMS": {
+        "name": "Squarespace",
+        "proof": "Found squarespace.com in HTML"
+      },
+      "Server": {
+        "name": "Squarespace",
+        "proof": "HTTP Header Server: Squarespace"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "100wwcstlw.org",
+    "technologies": {
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "shapirolawfirm.com",
+    "error": "HTTPSConnectionPool(host='shapirolawfirm.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1032)')))",
+    "technologies": {}
+  },
+  {
+    "domain": "joseph-herber.business.site",
+    "technologies": {}
+  },
+  {
+    "domain": "arol.cl",
+    "technologies": {
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  },
+  {
+    "domain": "sindacatobadanti.it",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "aruba-proxy",
+        "proof": "HTTP Header Server: aruba-proxy"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      }
+    }
+  },
+  {
+    "domain": "1stclairavewest.com",
+    "error": "HTTPSConnectionPool(host='1stclairavewest.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1032)')))",
+    "technologies": {}
+  },
+  {
+    "domain": "lighthouseprc.org",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "5rcircleprocess.weebly.com",
+    "technologies": {
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "cloudflare",
+        "proof": "HTTP Header Server: cloudflare"
+      },
+      "CDN": {
+        "name": "Cloudflare",
+        "proof": "Found Cloudflare in HTTP headers"
+      },
+      "Security": [
+        {
+          "name": "reCAPTCHA",
+          "proof": "Found reCAPTCHA in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "unitedveterinaryservice.com",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "construccionesyatecnicas.com",
+    "error": "HTTPSConnectionPool(host='construccionesyatecnicas.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1032)')))",
+    "technologies": {}
+  },
+  {
+    "domain": "joburgheritage.org.za",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Analytics": [
+        {
+          "name": "Google Analytics",
+          "proof": "Found gtag or google-analytics.com"
+        }
+      ],
+      "Server": {
+        "name": "nginx",
+        "proof": "HTTP Header Server: nginx"
+      },
+      "Payment": [
+        {
+          "name": "WooCommerce",
+          "proof": "Found WooCommerce in HTML"
+        }
+      ]
+    }
+  },
+  {
+    "domain": "bfnelson.it",
+    "technologies": {
+      "CMS": {
+        "name": "WordPress",
+        "proof": "Found wp-content/wp-includes in HTML"
+      },
+      "Server": {
+        "name": "LiteSpeed",
+        "proof": "HTTP Header Server: LiteSpeed"
+      },
+      "Backend": {
+        "name": "PHP/8.2.30",
+        "proof": "HTTP Header X-Powered-By: PHP/8.2.30"
+      }
+    }
+  },
+  {
+    "domain": "rivithead.com",
+    "technologies": {
+      "Server": {
+        "name": "Apache",
+        "proof": "HTTP Header Server: Apache"
+      }
+    }
+  }
+]
